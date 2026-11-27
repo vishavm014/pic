@@ -1,0 +1,20 @@
+* {
+  margin: 0%;
+}
+
+.appropriate {
+  margin: 10% 25% 10% 25%;
+  box-sizing: content-box;
+}
+img {
+  height: 30vw;
+  width: 46.8vw;
+}
+button {
+  width: 46.8vw;
+  height: 5vw;
+  font-family: Arial, Helvetica, sans-serif, monospace;
+  font-size: 80px;
+  color: white;
+  background: linear-gradient(to right, #ffae00, #11ff00);
+}
